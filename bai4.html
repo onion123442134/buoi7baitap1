@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính chu vi hình tròn</title>
+</head>
+<body>
+<h2>Tính chu vi hình tròn</h2>
+
+<label for="banKinh">Nhập bán kính (r):</label>
+<input type="number" id="banKinh">
+<button onclick="tinhChuVi()">Tính</button>
+
+<p id="ketqua"></p>
+
+<script>
+    function tinhChuVi() {
+        let r = parseFloat(document.getElementById("banKinh").value);
+
+        if (isNaN(r) || r <= 0) {
+            document.getElementById("ketqua").innerText = "Vui lòng nhập bán kính hợp lệ!";
+            return;
+        }
+
+        const PI = Math.PI;
+        let chuVi = 2 * PI * r;
+
+        document.getElementById("ketqua").innerText =
+            `Bán kính: ${r}\nChu vi: ${chuVi.toFixed(2)}`;
+    }
+</script>
+</body>
+</html>

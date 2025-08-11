@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Nhập điểm cho sinh viên </title>
+</head>
+<body>
+<script>
+    let ly = parseFloat(prompt('Nhập điểm Vật lý: '));
+    let hoa = parseFloat(prompt('Nhập điểm Hóa học: '));
+    let sinh = parseFloat(prompt('Nhập điểm Sinh học: '));
+
+    let tong = ly + hoa + sinh;
+    let trungbinh =tong/3;
+
+    // alert("Tổng điểm: " + tong + "\nĐiểm trung bình: " + trungbinh);
+    document.write("Tổng điểm: " + tong + "\nĐiểm trung bình: " + trungbinh);
+</script>
+</body>
+</html>

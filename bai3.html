@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính diện tích hình tròn</title>
+</head>
+<body>
+<h2>Tính diện tích hình tròn</h2>
+
+<label for="banKinh">Nhập bán kính (r):</label>
+<input type="number" id="banKinh">
+<button onclick="tinhDienTich()">Tính</button>
+
+<p id="ketqua"></p>
+
+<script>
+    function tinhDienTich() {
+        let r = parseFloat(document.getElementById("banKinh").value);
+        if (isNaN(r) || r <= 0) {
+            document.getElementById("ketqua").innerText = "Vui lòng nhập bán kính hợp lệ!";
+            return;
+        }
+        const PI = Math.PI;
+        let dienTich = PI * r * r;
+        document.getElementById("ketqua").innerText =
+            `Bán kính: ${r}\nDiện tích: ${dienTich.toFixed(2)}`;
+    }
+</script>
+</body>
+</html>
